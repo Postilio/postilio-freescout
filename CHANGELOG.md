@@ -6,6 +6,16 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.3]
+
+Tested with FreeScout 1.8.256.
+
+### Fixed
+
+- Postilio Dispatch - Inbound: when Postilio refuses to hand over a message, the fetch error now names its reason
+  (`Postilio answered 403 insufficient_scope …`), so a key without `inbound:read` or used from a network it is not
+  allowed from is found at once.
+
 ## [0.1.2]
 
 ### Fixed
