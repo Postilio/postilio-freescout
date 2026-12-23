@@ -12,7 +12,7 @@ Two [FreeScout](https://freescout.net) modules for [Postilio](https://postilio.e
 
 Each module works on its own and is switched on per mailbox. Use either or both.
 
-> Version 0.1.0, tested with FreeScout 1.8.250 on PHP 8.2. Postilio's inbound mail is an invite-only preview; see
+> Send 0.1.0 and Inbound 0.1.3, tested with FreeScout 1.8.256 on PHP 8.2. Postilio's inbound mail is an invite-only preview; see
 > [CHANGELOG.md](CHANGELOG.md).
 
 ## Install
